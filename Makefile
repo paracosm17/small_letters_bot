@@ -36,3 +36,7 @@ verify-db:
 
 run:
 	$(PYTHON) -m bot
+
+.PHONY: lock
+lock:
+	uv pip compile pyproject.toml --python-version 3.13.15 --generate-hashes --no-annotate --no-header --output-file requirements.txt

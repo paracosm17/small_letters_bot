@@ -23,7 +23,7 @@ RUN apt-get update \
 WORKDIR /app
 
 COPY requirements.txt ./
-RUN uv pip install --system --no-cache -r requirements.txt
+RUN uv pip install --system --require-hashes --only-binary :all: --no-cache -r requirements.txt
 
 COPY . .
 
