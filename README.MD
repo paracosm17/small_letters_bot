@@ -114,3 +114,7 @@ The retired `migrate_db.py` belonged to an older SQLite migration and is intenti
 ## Updating dependencies
 
 Edit direct dependencies in `pyproject.toml`, run `make lock`, and review the versions and hashes in `requirements.txt`. For a transitive update, append `--upgrade-package NAME` to the command shown by `make -n lock`. Run `make setup` and `make check` before release. The production image installs only wheels with matching SHA-256 hashes.
+
+## License
+
+You may install, run and privately modify the author’s work for personal, noncommercial use. Keep the credits. Sharing copies, operating a service for others or using it for business requires separate written permission. See [LICENSE](LICENSE) for scope and exceptions.
